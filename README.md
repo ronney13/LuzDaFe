@@ -11,6 +11,7 @@ As versões estão na página de [Releases](https://github.com/ronney13/LuzDaFe/
 | Plataforma | Arquivo |
 | ---------- | ------- |
 | **Windows** | `LuzDaFe-Setup.exe` ou `LuzDaFe-Setup.msi` |
+| **macOS** | `LuzDaFe-macos-arm64.tar.gz` (Apple Silicon) ou `LuzDaFe-macos-x64.tar.gz` (Intel) |
 | **Linux** | `LuzDaFe-linux-amd64.deb`, `luzdafe-1.0.9-1.x86_64.rpm`, `luzdafe-1.0.9-1-x86_64.pkg.tar.zst` (Arch), `LuzDaFe-1.0.9-x86_64.AppImage` ou `LuzDaFe-Linux-x64.tar.gz` |
 | **Android** | `LuzDaFe-Android.apk` |
 
